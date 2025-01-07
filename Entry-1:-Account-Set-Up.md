@@ -1,0 +1,6 @@
+## Workflow
+[X] create an issue to be added to the BCB420 repository
+[X] set up the main page for my personal wiki
+[X] start wiki entries for Account Set Up (this activity) and Studying for Quiz
+[] download docker
+[] new image and container using the BCB420 dockerfile https://hub.docker.com/repository/docker/risserlin/bcb420-base-image
