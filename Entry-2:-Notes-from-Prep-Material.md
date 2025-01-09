@@ -13,12 +13,16 @@
 * wiki-markup [templates](https://bcb420-2025.github.io/General_course_prep/journal.html#wikitext-template) for journal entries 
 
 ### 4 Insights!
+* pay attention to your thought processes in this course and record interesting thoughts on the [[insights!]] page
+
+### Plagiarism and academic integrity
+come back to this
 
 ### Tasks
 * Task 1 - complete
 * Task 2 - half complete, need to find Prof Isserlin's User Page
 -> note: skipped creating the Journal page for now because I found it unnecessary but I could add it later
-* Task 3 - 
+* Task 3 - complete
 
 ### To Do's for myself, things that are unclear
 * figure out namespaces and categories
@@ -26,5 +30,6 @@
 * where can I find the rubric for the course journal? -> not sure how up to date this is but this is [the rubric linked in chapter 4](http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Rubrics#Insights)
 * a little confused, it says "I would prefer that you do not create new categories" but the tasks ask for categories to be added...?
 * are the tags supposed to be working...?
+
 
 {{CC-BY}}
