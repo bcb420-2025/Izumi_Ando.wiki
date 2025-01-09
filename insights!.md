@@ -1,3 +1,4 @@
+# Insights
 # Insight Template
 ## Insight XX: Short Title
 Date:     
