@@ -12,5 +12,5 @@ Favorite Food: grapefruit!!
 * [[Entry-2:-Notes-from-Prep-Material]]
 * [[Entry-3:-Plagiarism-Module-in-Bioinfo-Prep]]
 
-[[Category:BCB410_2025]]    
+[[Category:BCB420_2025]]    
 {{CC-BY}}
