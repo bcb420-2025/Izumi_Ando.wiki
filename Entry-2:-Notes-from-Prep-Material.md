@@ -16,7 +16,7 @@
 
 ### Tasks
 * Task 1 - complete
-* Task 2 - half complete, need to 1) add a cateogry (I thought this was not supported?), 2) find Prof Isserlin's User Page
+* Task 2 - half complete, need to find Prof Isserlin's User Page
 -> note: skipped creating the Journal page for now because I found it unnecessary but I could add it later
 * Task 3 - 
 
@@ -24,5 +24,6 @@
 * figure out namespaces and categories
 * is this Github wiki supposed to be viewable in a Wikipedia or course wiki type UI?
 * where can I find the rubric for the course journal? -> not sure how up to date this is but this is [the rubric linked in chapter 4](http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Rubrics#Insights)
+* so confused, it says "I would prefer that you do not create new categories" but the tasks ask for categories to be added...?
 
 {{CC-BY}}
