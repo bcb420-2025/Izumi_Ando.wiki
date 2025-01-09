@@ -16,6 +16,7 @@
 * pay attention to your thought processes in this course and record interesting thoughts on the [[insights!]] page
 
 ### Plagiarism and academic integrity
+[[Entry-3:-Plagiarism-Module-in-Bioinfo-Prep]]
 come back to this
 
 ### Tasks
