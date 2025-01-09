@@ -10,3 +10,6 @@ Favorite Food: grapefruit!!
 ## Course Journal
 * [[Entry-1:-Account-Set-Up]]
 * [[Entry-2:-Notes-from-Prep-Material]]
+
+[[Category:BCB410_2013]]
+{{CC-BY}}
