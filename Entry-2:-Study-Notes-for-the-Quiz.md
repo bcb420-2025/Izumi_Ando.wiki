@@ -1,4 +1,4 @@
-# Unit 1 Bioinfor Prep
+# Unit 1 Bioinfo Prep
 [Link to resource](https://bcb420-2025.github.io/General_course_prep/)     
 
 * [Secion 2.5 Editing Basics](https://bcb420-2025.github.io/General_course_prep/wiki.html#editing-basics) covers Markdown essential to make the wiki as readable and aesthetic as possible. Refer back to this when you want to make it look a particular way.
