@@ -22,7 +22,7 @@ I would propose using a gene-regulatory network with a binary weight to determin
 
 ## Chapter 3 : Storing Data
 Estimate time for completion: 30 mins    
-Actual time taken for completion: X mins
+Actual time taken for completion: 40 mins
 
 * Text files : difficult to perform operations
 * Spreadsheets : data in one place, easy to edit, good for quick analysis BUT complex queries require programming & does tno scale well
@@ -33,7 +33,7 @@ Actual time taken for completion: X mins
 * Think of entities as a df, with each attribute being a column.
 
 ### Task 2 - skipped as the link was broken
-### Task 3
+### Task 3 - done on local machine
 
 
 
