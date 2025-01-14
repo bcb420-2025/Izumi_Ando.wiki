@@ -28,7 +28,14 @@ a procedure in the methods section of a journal article, as you would cite it in
   
 > [1] van Kempen, M., Kim, S. S., Tumescheit, C., Mirdita, M., Lee, J., Gilchrist, C. L. M., Söding, J., & Steinegger, M. (2024). Fast and accurate protein structure search with Foldseek. Nature Biotechnology, 42(2), 243–246. https://doi.org/10.1038/s41587-023-01773-0
 
+a piece of code you found in a StackOverflow article, as you would put it as a comment into computer code
+```
+# code below was inspired by 
+```
 
+some contents from a classmate’s journal that you incoporate into your own journal
+> My classmate Bob had an interesting idea logged in his journal (page linked below) ... I took inspiration from it to do ...      
+> Bob daBuilder's Course Journal Entry (github.com/bcb420-2025/Bob_daBuilder/wiki/cool-idea)
 
 
 
