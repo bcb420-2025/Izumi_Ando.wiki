@@ -29,8 +29,28 @@ a procedure in the methods section of a journal article, as you would cite it in
 > [1] van Kempen, M., Kim, S. S., Tumescheit, C., Mirdita, M., Lee, J., Gilchrist, C. L. M., Söding, J., & Steinegger, M. (2024). Fast and accurate protein structure search with Foldseek. Nature Biotechnology, 42(2), 243–246. https://doi.org/10.1038/s41587-023-01773-0
 
 a piece of code you found in a StackOverflow article, as you would put it as a comment into computer code
-```
-# code below was inspired by 
+```{r}
+# code below was taken from s StackOverflow article by Guibor Camargo Salamanca
+# https://stackoverflow.com/collectives/r-language/articles/76047656/create-multiple-pdf-html-reports-using-r-markdown-in-a-loop
+
+# b. Create a ggplot2 graph
+p <- iris %>%
+  # b1. Filter the dataset by an specific species:
+  filter(Species == params$species) %>% 
+  
+  # b2. Create a plot
+  ggplot(aes(Sepal.Length)) +
+  geom_density(fill = "cyan4", alpha = .6) +
+  theme_minimal() +
+  theme(text = element_text(family = "serif"),
+        plot.title = element_text(hjust = .5)) +
+  labs(title = paste0(params$species, "'s sepal length"))
+
+# b3. Save the plot with ggsave as a ".png" figure
+ggsave("plot.png", p, height = 3, width = 4)
+
+# b4. Import it with knitr::include_graphics()
+knitr::include_graphics("plot.png")
 ```
 
 some contents from a classmate’s journal that you incoporate into your own journal
