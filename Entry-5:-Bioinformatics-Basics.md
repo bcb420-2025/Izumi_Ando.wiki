@@ -35,5 +35,18 @@ Actual time taken for completion: 40 mins
 ### Task 2 - skipped as the link was broken
 ### Task 3 - done on local machine
 
+## Chapter 4 : Bioinformatics Databases
+Estimate time for completion: 30 mins    
+Actual time taken for completion: X mins
+
+[Introductory Notes](https://bcb420-2025.github.io/Bioinfo_Basics/boris_docs/BIN-Databases.pdf)
+* "Database" can refer to the data stored or the layered system to maintain & organize the data.
+* Each category of users interfaces with the database in a different way. Regular users:web, applications:API, Other information systems (ex databases):Libraries, Database Admin (DBA):Console.
+* **Query System** : brain 🧠 of the database. translates interaction requests into commands for the storage engine.
+* **Storage management system** : heart 🫀 of the system. carries out transactions of the data (adding, modifying, retrieving, deleting etc). must make sure transactions between multiple users do not interfere with one another. -> achieved by implementing ACID requirements
+> ACID REQUIREMENTS     
+> ATOMICITY : transactions are NOT divisible AND always either completely succeed or completely fail    
+> CONSISTENCY : 
+
 
 
