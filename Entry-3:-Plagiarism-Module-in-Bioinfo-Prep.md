@@ -1,5 +1,5 @@
-Estimated time for completion: 20 mins
-Actual time taken for completion: 40 mins 
+Estimated time for completion: 20 mins       
+Actual time taken for completion: 40 mins (finding sources for examples took way too long...)
 
 [Plagiarism Module Page](https://bcb420-2025.github.io/General_course_prep/plagiarism.html)
 
