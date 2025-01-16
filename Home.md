@@ -14,5 +14,8 @@ Favorite Food: grapefruit!!
 * [[Entry-4:-R-Basics-Notes]]
 * [[Entry-5:-Bioinformatics-Basics]]
 
+## Other Pages
+* [[insights!]]
+
 [[Category:BCB420_2025]]    
 {{CC-BY}}
