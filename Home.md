@@ -1,6 +1,7 @@
 Welcome to the Izumi_Ando wiki!
 
 
+
 ### Quick Self Intro
 Name: Izumi Ando    
 Programs: Bioinformatics & Computational Biology Specialist 🧬 + Computer Science Major 💻, fourth year final semester!    
