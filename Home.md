@@ -1,6 +1,7 @@
 Welcome to the Izumi_Ando wiki!
 
-
+![My life by DALLE](https://github.com/user-attachments/assets/dd17b7cc-7df6-4a75-b75c-6feabebc945c)
+This is what chatGPT thinks my life looks like based on all the debugging it has helped me do 😇
 
 ### Quick Self Intro
 Name: Izumi Ando    
