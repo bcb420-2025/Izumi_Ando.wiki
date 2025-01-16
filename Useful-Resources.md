@@ -1,0 +1,3 @@
+### For when you are looking for available tools
+* [R Packages by category](https://cran.r-project.org/web/views/) introduced in [R Basics Chapter 2](https://bcb420-2025.github.io/R_basics/r_install.html)
+* [Everything R packages, list of available CRAN packages by publication date](https://cran.r-project.org/web/packages/) introduced in [R Basics Chapter 2](https://bcb420-2025.github.io/R_basics/r_install.html)
