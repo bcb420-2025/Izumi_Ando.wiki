@@ -16,6 +16,7 @@ Favorite Food: grapefruit!!
 
 ## Other Pages
 * [[insights!]]
+* [[Useful-Resources]]
 
 [[Category:BCB420_2025]]    
 {{CC-BY}}
