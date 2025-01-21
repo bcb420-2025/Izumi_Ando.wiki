@@ -87,4 +87,132 @@ Notes from resources : [How to write a reporducible example](http://adv-r.had.co
 * use minimal datasets, runnable code, and necessary settings for environment (such as `sessionInfo()` or `seed`)
 
 ## Chapter 6 : Basics of R syntax
-⏰ estimated time for completion : actual time taken - 10 mins : X mins
+⏰ estimated time for completion : actual time taken - 10 mins : 15 mins
+
+### Task 11, 12 - test the operators and variables
+* `%/%` : integer division
+* `%%` : modulo, returns remainder     
+skipping other operators that I am familiar with
+* `tail(var, num)` : returns the last num items in var
+* be careful of reserved variable names, see `?reserved`
+* try not to use variables that are the same as parameter names
+
+## Chapter 7 : R scalars and vectors
+⏰ estimated time for completion : actual time taken - 20 mins : 28 mins
+
+* a given object can be examined by `mode()`, `typeof()`, and `class()`
+* `==` comparisons between an int and float of the same number will return TRUE but NOT in function `identical`
+* `(x <- 17)` : adding parenthesis around assignments will print out the value
+* elements in vectors will be coerced into the same type
+
+### Indexing & Subsetting
+* starts at 1 not 0
+* `head()`, `tail()` could be useful
+* you can also index by range `myVec[1:4]`, `myVec[4:1]` (backwards) or using `seq(from=x, to=y, by=z)`
+* negative indexing will omit the element at that index
+* you can subset by boolean vectors `myVec[myVec > 4]` only returns elements that are larger than 4
+* you can also subset by names (if available) like "summary(myVec)["Median"]`. In this case, summary(myVec) is a vector with a "Median" element
+* "[" is an operator!
+* you can also add new items at indexes beyond the length of your current vector (ex, if `length(x)` is 3, you can run `x[10] <- 10`). empty slots will be filled with `NA`
+
+### Task 13 - scalars
+ran on RStudio
+* use the `objectInfo()` in the `R_Exercise-BasicSetup` R project to examine different objects
+* code for `objectInfo()` provided in the resource. this is good to have.
+```
+## function (x) 
+## {
+##     cat("object contents:")
+##     print(x, digits = 22)
+##     cat("\nstructure of object:\n")
+##     str(x)
+##     if (!is.list(x)) {
+##         cat("\nmode:   ", mode(x), "\n")
+##         cat("typeof: ", typeof(x), "\n")
+##         cat("class:  ", class(x), "\n")
+##     }
+##     if (!is.null(attributes(x))) {
+##         cat("\nattributes:\n")
+##         attributes(x)
+##     }
+## }
+```
+
+### Task 14 -  vectors
+* you can run mathematical operations on vectors : they will be applied to each element
+* given a vector `a`, `dim(a) <- c(2,4)` creates a matrix with the contents of `a` with the given dimensions
+* `dim()` can also return the dimensions of the input
+
+### Task 15 - matrices
+* matrix indexing / subsetting can be done by `m[row, column]` either with scalars or vectors/ranges
+
+## Chapter 8 : Data Frames
+⏰ estimated time for completion : actual time taken - 20 mins : 12 mins
+
+### Task 16 - Basic operations
+* make it a habit to make sure `stringsAsFactors = FALSE` to avoid issues.
+* basic data frame operations below
+```
+# for a data frame called df
+rownames(df) # either to return row names or assign (you need <- assignment for this)
+nrow(df)
+ncol(df)
+x <- df[2,] # assigning the second row to x
+# assume the name of the second row is "two"
+df["two", ] # returns the second row
+df[-2, ] # removes the second row
+df <- rbind(df, x) # adds the removed row back in at the bottoma
+```
+
+### Task 17 - modify data frame
+* renamed a single row name in the df by 1) extracting the row names, modifying the element that needs to be changed, reassigning the modified vector as the row names of the data frame
+
+## Chapter 9 : Lists
+⏰ estimated time for completion : actual time taken - 20 mins : 15 mins
+
+### Task 18
+* you can index lists by `[[x]]` where x is a numerical index or by `$` like a data frame column
+
+### Task 19
+```
+pACYC184 <- list(size=4361, marker=c("Amp", "Tet"), ori="ColE1")
+pUC19 <- list(size=2686, marker="ampicillin", ori="ColE1", accession="L01397", BanI=c(235, 408, 550, 1647) )
+plasmidDB <- list()
+plasmidDB[["pUC19"]] <- pUC19
+plasmidDB[["pACYC184"]] <- pACYC184
+plasmidDB[["pBR322"]] <- list(size=4361, marker=c("Amp", "Tet"), ori="ColE1")
+(sizes <- unlist(lapply(plasmidDB, function(x) x$size)))
+min(sizes)
+```
+
+## Chapter 10 : Subsetting and filerting R objects
+⏰ estimated time for completion : actual time taken - 15 mins : 20 mins
+
+### Task 20
+* you can subset columns or rows using vectors to take out multiple sections
+* you can also subset using booleans
+```
+# returns all names in rows that are not "ColE1" in the "Ori" column
+plasmidData$Name[plasmidData$Ori != "ColE1"]
+# returns TRUE / FALSE for each row
+plasmidData$Ori != "ColE1"
+## [1] FALSE FALSE  TRUE
+```
+* `order(df$size)` will return the ranks of rows in `df` by the values in the `size` column
+* `df[order(df$size), ]` will order the entire `df` based on the values in the `size` column
+* `grep("monkey", df$animal)` will return the INDICES of the rows which match "monkey" in the "animal" column
+
+### Task 21
+Done locally.
+
+## Chapter 11 : Control Structures of R
+⏰ estimated time for completion : actual time taken - 25 mins : 10 mins so far
+
+* many built in conditional functions
+<img width="461" alt="R conditionals" src="https://github.com/user-attachments/assets/4b84f028-7024-45fd-8c5b-a55142b02754" />
+* `ifelse(cond, true, false)` function for if / else to save space
+* single `|` and `&` are vectorized so always use `||` and `&&` in control structures like `if` `else`
+* vectorizing saves a lot of time!! try to run vector operations instead of running loops
+* safer to use `seq_along(x)` instead of range (such as `1:length(x)`) to avoid errors when `x` is empty
+
+start at task 22
