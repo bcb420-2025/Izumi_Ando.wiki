@@ -1,3 +1,5 @@
+🕊️: the lecture notes have code snippets not included in my personal notes. will refer to those and try it on my own dataset in an R notebook.
+
 ## Normalization - high level overview
 * normalization is done to control variation caused by technical details
 * take note of the differences in each sample (techniques, who handled the data)
