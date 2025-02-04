@@ -18,4 +18,7 @@
 * if you have an ensemble ID, you can tell between a gene or sample by checking if they have a "G"
 * remove low counts (different ways / rules to do this)
 * if you are going to use `edgeR`'s rule for removing genes that are not expressed by all members of a group (ex: control), make sure you are defining your groups clearly
+* check the differences in the distribution of your data (density) before and after removing low counts
+* you need to tell `edgeR` your groups to do certain computations related to normalization
+
 
