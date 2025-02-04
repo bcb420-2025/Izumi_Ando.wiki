@@ -1,5 +1,5 @@
 ### Criteria
-* Cancer related dataset from Japan
+* Cancer related dataset from Japan, or labs in universities I might want to work in in the future
 * 6+ samples, 3 per comparable conditions, all from homo sapiens
 * bulk RNAseq
 * published in or after 2022
