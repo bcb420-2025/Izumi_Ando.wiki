@@ -25,3 +25,8 @@
 * ETH Zurich
 * data file is very organized this might be good to work with
 * publication in [EMBO Molecular Medicine](https://www.embopress.org/doi/full/10.15252/emmm.202317761#emmm202317761-fig-0003)
+
+### Candidate 5: [GSE201427](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE201427)
+* ETH Zurich
+* data file is very organized
+* publication in [Cell Press](https://www.cell.com/cell-reports/fulltext/S2211-1247(22)01084-1?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2211124722010841%3Fshowall%3Dtrue)
