@@ -17,3 +17,6 @@
 ### Candidate 3: [GSE214968](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE214968)
 * publication in [Nature Portfolio](https://www.nature.com/articles/s41591-024-03224-y)
 * **Issue**: this dataset is scRNAseq, the publication also has other bulk RNA seq data as well but it only has 2 samples
+
+### Candidate 4: [GSE226798](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226798)
+* publication in [EMBO Molecular Medicine](https://www.embopress.org/doi/full/10.15252/emmm.202317761#emmm202317761-fig-0003)
