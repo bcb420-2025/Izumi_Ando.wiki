@@ -12,3 +12,8 @@
 ### Candidate 2: [GSE275276](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275276)
 * publication in [Integrative Biology](https://academic.oup.com/ib/article/doi/10.1093/intbio/zyad013/7328983#422240759)
 * uses enteroids (type of organoid) to test the anti-tumor effect of FLASH radiation therapy
+* **Issue**: data file broken
+
+### Candidate 3: [GSE214968](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE214968)
+* publication in [Nature Portfolio](https://www.nature.com/articles/s41591-024-03224-y)
+* **Issue**: this dataset is scRNAseq, the publication also has other bulk RNA seq data as well but it only has 2 samples
