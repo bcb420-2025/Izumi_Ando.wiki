@@ -13,3 +13,9 @@
 * RLE: implemented in `DESeq`, compared btwn genes
 * **Question** : in the video, there are a few distributions being shown, what are the x and y axes for these?
 * **Question**: what is an MA plot?
+
+## Normalizing Our Dataset
+* if you have an ensemble ID, you can tell between a gene or sample by checking if they have a "G"
+* remove low counts (different ways / rules to do this)
+* if you are going to use `edgeR`'s rule for removing genes that are not expressed by all members of a group (ex: control), make sure you are defining your groups clearly
+
