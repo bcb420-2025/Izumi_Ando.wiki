@@ -1,4 +1,4 @@
-## Normalization
+## Normalization - high level overview
 * normalization is done to control variation caused by technical details
 * take note of the differences in each sample (techniques, who handled the data)
 * cell lines can reduce the amount of biological differences compared to using samples from different patients in the same state
@@ -20,5 +20,12 @@
 * if you are going to use `edgeR`'s rule for removing genes that are not expressed by all members of a group (ex: control), make sure you are defining your groups clearly
 * check the differences in the distribution of your data (density) before and after removing low counts
 * you need to tell `edgeR` your groups to do certain computations related to normalization
+* you can inspect the **separation** of your datasets using a **multidimensional scaling (MDS) plot** after normalization. if it looks too "unseparated" you can consider changing your groupings is possible.
+* calculate **dispersion** and plot with **BCV**
+* **Question**: why do we need to see the dispersion?
+* all of this is to make sure you datasets follow your tool's assumptions! (for example, `edgeR` assumes a negative binomial distribution)
+* **Question**: what is the exhaustive list of assumptions we need to account for??
+
+
 
 
