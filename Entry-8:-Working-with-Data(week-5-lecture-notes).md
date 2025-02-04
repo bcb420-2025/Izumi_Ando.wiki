@@ -6,3 +6,10 @@
 ### Methods
 * RPKM, FPKM
 * sometimes done by distribution (normal, bimodal, poisson, power log), your dataset will probably mimic one of these
+* common methods are different per data type!
+* for microsrray: quantile normalization is common
+* for RNA seq: trimmed mean of m-values (TMM), relative log expression (RLE)
+* TMM: implemented in `edgeR`, compares btwn samples
+* RLE: implemented in `DESeq`, compared btwn genes
+* **Question** : in the video, there are a few distributions being shown, what are the x and y axes for these?
+* **Question**: what is an MA plot?
