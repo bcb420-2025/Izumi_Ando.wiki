@@ -26,6 +26,13 @@
 * all of this is to make sure you datasets follow your tool's assumptions! (for example, `edgeR` assumes a negative binomial distribution)
 * **Question**: what is the exhaustive list of assumptions we need to account for??
 
+## Identifier mapping
+* lots of databases have gene annotations, NCBI/ensembl/uniprot (more protein heavy) all talk to each other
+* emsemble `biomart` is helpful, no code necessary, but for this course code is necessary
+* some datasets may not have gene identifiers originally because data generation can rely on different identifiers
+* some times gene names get lost as datasets get updated (weird)
+
+
 
 
 
