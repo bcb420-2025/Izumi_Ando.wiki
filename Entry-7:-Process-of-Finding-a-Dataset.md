@@ -28,5 +28,6 @@
 
 ### Candidate 5: [GSE201427](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE201427)
 * ETH Zurich
-* data file is very organized
+* data file is very organized, and paper is readable
+* dataset of Panc1 cells either treated with control siRNA or siRNA targeting SF3B1, 3 of each
 * publication in [Cell Press](https://www.cell.com/cell-reports/fulltext/S2211-1247(22)01084-1?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2211124722010841%3Fshowall%3Dtrue)
