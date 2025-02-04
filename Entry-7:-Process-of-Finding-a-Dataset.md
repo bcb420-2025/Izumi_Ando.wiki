@@ -6,17 +6,21 @@
 * ideally associated with a publication in a notable journal
 
 ### Candidate 1: [GSE252906](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252906)
+* Japan
 * publication in [Gynecologic Oncology](https://www.gynecologiconcology-online.net/article/S0090-8258(24)01092-8/fulltext) which has a slightly low but not too low IF
 * **Concern** : The main analysis done in this dataset is differential expression analysis. Is this okay? - (update) Yes according to Prof Isserlin
 
 ### Candidate 2: [GSE275276](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275276)
+* Stanford
 * publication in [Integrative Biology](https://academic.oup.com/ib/article/doi/10.1093/intbio/zyad013/7328983#422240759)
 * uses enteroids (type of organoid) to test the anti-tumor effect of FLASH radiation therapy
 * **Issue**: data file broken
 
 ### Candidate 3: [GSE214968](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE214968)
+* ETH Zurich
 * publication in [Nature Portfolio](https://www.nature.com/articles/s41591-024-03224-y)
 * **Issue**: this dataset is scRNAseq, the publication also has other bulk RNA seq data as well but it only has 2 samples
 
 ### Candidate 4: [GSE226798](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226798)
+* ETH Zurich
 * publication in [EMBO Molecular Medicine](https://www.embopress.org/doi/full/10.15252/emmm.202317761#emmm202317761-fig-0003)
