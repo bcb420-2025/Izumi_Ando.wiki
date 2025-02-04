@@ -15,6 +15,9 @@ Favorite Food: grapefruit!!
 * [[Entry-3:-Plagiarism-Module-in-Bioinfo-Prep]]
 * [[Entry-4:-R-Basics-Notes]]
 * [[Entry-5:-Bioinformatics-Basics]]
+* [[Entry-6:-Rmd-&-Finding-a-Dataset-(Week-3,-4-lecture-notes)]]
+* [[Entry-7:-Process-of-Finding-a-Dataset]]
+* [[Working with Data(week 5 lecture notes)]]
 
 ## Other Pages
 * [[insights!]]
