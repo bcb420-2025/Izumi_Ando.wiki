@@ -31,3 +31,17 @@ csl: biomed-central.csl
 * Step 3: add Bibtex citation to your `bib` file.
 * Step 4: add citation by adding `[@tag_for_publication]` to your text, and the in-text citation and references list will be generated.
 
+# Types of Expression Data
+* main ones: microarray, bulk RNAseq, single cell RNAseq
+* microarray uses chips with oligonucleotide probes
+* single cell is specialized version of bulk RNA seq
+
+**Main focus of this course is bulk RNA seq**
+* bulk RNAseq types: short / long read, direct read but majority is short read illumina
+* considerations: # of samples, sample prep method, read depth, single or paired reads
+* processing: alignment & assembly > quantification > normalization & filtering
+* if you are curious, the tools that can be used for each step are listed in the slides
+
+![screenshot from lecture3_types_expression_data.pdf](https://github.com/user-attachments/assets/7de2786c-644a-47b0-903c-3f7bbed21fd0)
+
+**Slide from lecture 3**
