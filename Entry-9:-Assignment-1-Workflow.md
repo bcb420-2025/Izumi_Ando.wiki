@@ -50,3 +50,11 @@ dim(panc1Data)
 * normalize data
 * put together rough draft of the report
 * make a list of next to do's
+
+## Day 3 - Feb 10th, 2025
+**Selected Experiment**:
+Pac1 cells treated with control siRNA (control group) and siRNA targeting SF3B1.    
+Other experimental conditions: exposed to 1% O2 for 8 hours.    
+
+### Notes:
+* 
