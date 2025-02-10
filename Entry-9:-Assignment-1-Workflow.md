@@ -53,8 +53,23 @@ dim(panc1Data)
 
 ## Day 3 - Feb 10th, 2025
 **Selected Experiment**:
-Pac1 cells treated with control siRNA (control group) and siRNA targeting SF3B1.    
-Other experimental conditions: exposed to 1% O2 for 8 hours.    
+Pac1 cells treated with control siRNA (control group) and siRNA targeting SF3B1 (to knock out SF3B1).    
+Other experimental conditions: exposed to hypoxic conditions (1% O2) for 8 hours.   
+* The purpose of this experiment was to study the differences in gene expression related to HIF-1 with and without the presence of SF3B1
 
-### Notes:
-* 
+**Notes from Associated Publication**     
+[PMID: 36001976](https://pubmed.ncbi.nlm.nih.gov/36001976/)
+* SF3B1 is a splicing factor
+* Mutations in SF3B1 frequently occur in multiple types of cancer
+* These mutations can drive tumor progression by activating cryptic splice sites in multiple genes
+* **Main Argument**: "SF3B1 is a HIF-1 (hypoxia inducible factor) target gene that positively regulates HIF-1 complex pathway activity"
+* **Why this is important**: this could be a "potential explanation for the link between high SF3B1 expression and aggressiveness of solid tumors"
+* hypoxia : low levels of oxygen in tissue
+* **Hypothesis for SF3B1's contribution to tumor progression**: Upregulation of wild-type SF3B1 in tumors allows for adaptation to hypoxia. (Because, in the heart, overexpression of SF3B1 is induced by hypoxia and solid cancers are poorly oxygenated.)
+* Quote about my dataset: "Differential RNA-seq in PANC1 cells further enabled us to define a subset of 86 of 192 direct HIF1a target genes (with HIF1a ChIP peaks within a 3 kb distance) that are dependent on SF3B1 for transcriptional upregulation upon hypoxia (Figure 3F)."
+
+<img width="323" alt="Figure3F" src="https://github.com/user-attachments/assets/e7fcac33-2c65-4453-8474-d06adea74ea4" />
+
+**Questions**    
+* what is the HIF-1 complex pathway
+* how is the effect of SF3B1 on the HIF-1 pathway related to tumor progression
