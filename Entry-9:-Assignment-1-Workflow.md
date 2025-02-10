@@ -69,6 +69,8 @@ Other experimental conditions: exposed to hypoxic conditions (1% O2) for 8 hours
 * Quote about my dataset: "Differential RNA-seq in PANC1 cells further enabled us to define a subset of 86 of 192 direct HIF1a target genes (with HIF1a ChIP peaks within a 3 kb distance) that are dependent on SF3B1 for transcriptional upregulation upon hypoxia (Figure 3F)."
 
 <img width="323" alt="Figure3F" src="https://github.com/user-attachments/assets/e7fcac33-2c65-4453-8474-d06adea74ea4" />
+**Figure 3F from the publication**      
+
 
 **Questions**    
 * what is the HIF-1 complex pathway
