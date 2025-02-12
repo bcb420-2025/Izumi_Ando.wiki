@@ -20,7 +20,7 @@ Favorite Food: grapefruit!!
 * [[Entry-8:-Working-with-Data(week-5-lecture-notes)]]
 
 ## Assignments
-* [Assignment 1 HTML}(https://github.com/bcb420-2025/Izumi_Ando/blob/main/A1_Izumi_Ando/Izumi_Ando.html)
+* [Assignment 1 HTML](https://github.com/bcb420-2025/Izumi_Ando/blob/main/A1_Izumi_Ando/Izumi_Ando.html)
 
 ## Other Pages
 * [[insights!]]
