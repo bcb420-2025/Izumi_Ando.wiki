@@ -130,5 +130,21 @@ Other experimental conditions: exposed to hypoxic conditions (1% O2) for 8 hours
 
 
 ## Day 4 - Feb 11th, 2025
+Literally everything else. This is taking more time than I had hoped.
+
+⏰ : 8:30~20:00 (with maybe 2 hours total of break in between)
+ 
+**Overview of the things that I did today**     
+✅ Created the box plot to access the original data     
+✅ Mapped the EntrezIDs to HUGO genes (only to realize that the dataset already had better mappings that the tool could provide)     
+✅ Filtered out small values using the same threshold as the lecture     
+✅ De-normalized the data (that was already normalized to log2CPM) by manually finding read depth values for each sample from SRA     
+✅ Put together bibliography     
+💬 Tried to straighten everything out...    
+
+**Some Issues that I Faced**
+* Not being able to use `biomaRt` for the conversions. Couldn't fully dicypher the error message but it seemed like the library for mapping EntrezIDs was too small? -> This was resolved using the `org.Hs.eg.db` package
+* The dataset was already normalized but it was in log2CPM which is NOT the best for differential expression analysis (which we will be doing later in the course) -> literally reverted the calculations from raw counts to log2-CPM by manually searching for the read depth for each experiment on the SRA (only to find that TMM normalized data looks nearly identical to log2-CPM data).
+
 
 
