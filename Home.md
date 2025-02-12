@@ -19,6 +19,9 @@ Favorite Food: grapefruit!!
 * [[Entry-7:-Process-of-Finding-a-Dataset]]
 * [[Entry-8:-Working-with-Data(week-5-lecture-notes)]]
 
+## Assignments
+* Assignment 1 HTML
+
 ## Other Pages
 * [[insights!]]
 * [[Useful-Resources]]
