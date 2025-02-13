@@ -2,6 +2,7 @@
 ⏰ - expected-time:actual-time 10:17.75 hours
 * This assignment took a lot more time than expected but a lot of that time was taken in understanding what I had to do
 * I did not encounter too many errors hence this journal entry is quite short. I think this was because a lot of the plotting and processing used the code provided in class and the errors that came about from that code were easily adjustable.
+* I did the whole building / analysis process in the BCB420 docker
 
 ## Day 1 - Feb 7th, 2025 
 Approach: just start the assignment, see how far you get to gage how much time things take, which parts you get stuck on.
@@ -157,6 +158,7 @@ Literally everything else. This is taking more time than I had hoped.
 **Overview of the things that I did today**     
 * Went back in and fixed up some formatting
 * Added in comments fixed some spelling errors
+* Made sure the Rmd built properly by opening a new docker container - I actually caught one small error where a package could not be installed from CRAN (resolved when switched to BioConductor)
 * Adding in an internal navigation / link system with the following code
 ```
 <a id="some-id"></a> 
