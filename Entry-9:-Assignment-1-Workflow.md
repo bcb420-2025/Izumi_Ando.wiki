@@ -1,3 +1,8 @@
+## Notes Overall
+⏰ - expected-time:actual-time 10:17.75 hours
+* This assignment took a lot more time than expected but a lot of that time was taken in understanding what I had to do
+* I did not encounter too many errors hence this journal entry is quite short. I think this was because a lot of the plotting and processing used the code provided in class and the errors that came about from that code were easily adjustable.
+
 ## Day 1 - Feb 7th, 2025 
 Approach: just start the assignment, see how far you get to gage how much time things take, which parts you get stuck on.
 
@@ -144,7 +149,17 @@ Literally everything else. This is taking more time than I had hoped.
 
 **Some Issues that I Faced**
 * Not being able to use `biomaRt` for the conversions. Couldn't fully dicypher the error message but it seemed like the library for mapping EntrezIDs was too small? -> This was resolved using the `org.Hs.eg.db` package
-* The dataset was already normalized but it was in log2CPM which is NOT the best for differential expression analysis (which we will be doing later in the course) -> literally reverted the calculations from raw counts to log2-CPM by manually searching for the read depth for each experiment on the SRA (only to find that TMM normalized data looks nearly identical to log2-CPM data).
+* The dataset was already normalized but it was in log2CPM which is NOT the best for differential expression analysis (which we will be doing later in the course) -> literally reverted the calculations from raw counts to log2-CPM by manually searching for the read depth for each experiment on the SRA (only to find that TMM normalized data looks nearly identical to log2-CPM data). Details on what I did are in the [final submission}(https://github.com/bcb420-2025/Izumi_Ando/blob/main/A1_Izumi_Ando/Izumi_Ando.html).
 
+## Day 5 - Feb 12th, 2025 (extension day)
+⏰ : 16:00~19:50
 
+**Overview of the things that I did today**     
+* Went back in and fixed up some formatting
+* Added in comments fixed some spelling errors
+* Adding in an internal navigation / link system with the following code
+```
+<a id="some-id"></a> 
+[whatever text](#some-id)
+```
 
