@@ -9,7 +9,7 @@ Programs: Bioinformatics & Computational Biology Specialist 🧬 + Computer Scie
 Email: [izumi.ando@mail.utoronto.ca](izumi.ando@mail.utoronto.ca)    
 Favorite Food: grapefruit!!
 
-## Course Journal
+## Course Journal - P1
 * [[Entry-1:-Account-Set-Up]]
 * [[Entry-2:-Notes-from-Prep-Material]]
 * [[Entry-3:-Plagiarism-Module-in-Bioinfo-Prep]]
@@ -20,6 +20,8 @@ Favorite Food: grapefruit!!
 * [[Entry-8:-Working-with-Data(week-5-lecture-notes)]]
 * [[Entry-9:-Assignment-1-Workflow]]
 * [[Entry-10:-The-Human-Protein-Atlas-(Annotation-Source-Assignment)]]
+
+## Course Journal - P2 Notes from Readings
 
 ## Assignments
 * [Assignment 1 HTML](https://github.com/bcb420-2025/Izumi_Ando/blob/main/A1_Izumi_Ando/Izumi_Ando.html) (journal entry is separate, see Entry 9 above)
