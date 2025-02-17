@@ -22,7 +22,8 @@ Favorite Food: grapefruit!!
 * [[Entry-10:-The-Human-Protein-Atlas-(Annotation-Source-Assignment)]]
 
 ## Assignments
-* [Assignment 1 HTML](https://github.com/bcb420-2025/Izumi_Ando/blob/main/A1_Izumi_Ando/Izumi_Ando.html)
+* [Assignment 1 HTML](https://github.com/bcb420-2025/Izumi_Ando/blob/main/A1_Izumi_Ando/Izumi_Ando.html) (journal entry is separate, see Entry 9 above)
+* [Annotation Source Assignment](https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-10%3A-The-Human-Protein-Atlas-%28Annotation-Source-Assignment%29)
 
 ## Other Pages
 * [[insights!]]
