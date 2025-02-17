@@ -31,7 +31,7 @@ csl: biomed-central.csl
 * Step 3: add Bibtex citation to your `bib` file.
 * Step 4: add citation by adding `[@tag_for_publication]` to your text, and the in-text citation and references list will be generated.
 
-# Types of Expression Data
+## Types of Expression Data
 * main ones: microarray, bulk RNAseq, single cell RNAseq
 * microarray uses chips with oligonucleotide probes
 * single cell is specialized version of bulk RNA seq
