@@ -25,5 +25,5 @@ Uhlén, M., Fagerberg, L., Hallström, B. M., Lindskog, C., Oksvold, P., Mardino
 * Proteins 💪🏼: UniProt/SwissProt
 * Protein Structure 💠: I think this is HPA's naming system but it looks like the Ensembl ID for proteins + versioning
 * Anatomy/organ 🫀: UBERON Ontology
-* Cancer 🤕: there does not seem to be any, just a regular name (ex: "Liver Hepatocellular Carcinoma (TCGA)")
+* Cancer 🤕: there do not seem to be any, just a regular name (ex: "Liver Hepatocellular Carcinoma (TCGA)")
 * Antibodies 💉: HPA identifier system
