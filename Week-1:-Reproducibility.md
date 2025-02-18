@@ -46,13 +46,13 @@ Workflow managers were developed to solve these issues by automating and standar
 ### 3. Comparison of Different Workflow Managers
 Comparisons of several workflow managers based on usability, expressiveness, portability, scalability, and learning resources.
 
-![image](https://github.com/user-attachments/assets/e49e8e07-d35a-4a9e-8414-f3cdec63de2c)
+![image](https://github.com/user-attachments/assets/e49e8e07-d35a-4a9e-8414-f3cdec63de2c)       
 **Table taken from the paper cited above**       
 
 ### 4. Pipeline Sharing and Community-Curated Workflows
 To prevent redundant effort in pipeline development, community efforts have created curated repositories of reusable pipelines.
 
-![image](https://github.com/user-attachments/assets/fb244058-1e58-4999-84e7-6f49ac4cb108)
+![image](https://github.com/user-attachments/assets/fb244058-1e58-4999-84e7-6f49ac4cb108)       
 **Table taken from the paper cited above**       
 
 ### 5. Future Directions
@@ -100,6 +100,9 @@ Ziemann, M., Poulain, P., & Bora, A. (2023). The five pillars of computational r
 * include README in repos with project purpose, installation steps, expected outputs
 * use protocol repos like `protocols.io` for detailed workflows
 * use standardized reporting guidelines (MDAR, MIABi)
+
+![image](https://github.com/user-attachments/assets/d6c03cad-5839-44ba-ada2-f4c86ce38af0)      
+**Taken from the article**
 
 ### Challenges
 * Lack of incentives – Scientists are rewarded for novelty, not reproducibility.
