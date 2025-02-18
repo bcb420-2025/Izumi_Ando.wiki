@@ -1,5 +1,4 @@
-⏰ (expected vs actual time taken) - 1 hour : x hours     
-✨ = points I found insightful / interesting     
+⏰ (expected vs actual time taken) - 1 hour : 2.25 hours     
 
 ## Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers 
 This paper discusses how bioinformatics workflow managers address these challenges, making computational pipelines more efficient, shareable, and maintainable.
@@ -68,3 +67,48 @@ To prevent redundant effort in pipeline development, community efforts have crea
 **Improved Accessibility for Non-Computational Users**
 * Increasing integration of graphical interfaces in DSL-based workflow managers (e.g., Nextflow Tower).
 * Workflow repositories like WorkflowHub.eu are helping bridge gaps across different workflow languages.
+
+## The Five Pillars of Computational Reproducibility: Bioinformatics and Beyond
+Introduces a framework to improve computational reproducibility to ensure that research is transparent, reliable, and reusable.
+
+### Citation
+Ziemann, M., Poulain, P., & Bora, A. (2023). The five pillars of computational reproducibility: bioinformatics and beyond. Briefings in bioinformatics, 24(6), bbad375. https://doi.org/10.1093/bib/bbad375
+
+### Notes
+
+### Motivation
+* Computational reproducibility is critical for ensuring research reliability.
+* There are real world consequences to lack of reproducibility, case study below
+> In 2006, a study on genomic signatures for chemotherapy selection was retracted due to severe data errors such as mislabeling, duped data etc. These flaws influenced clinical trials leading to patient lawsuits against Duke.
+
+### 5 Pillars of Computational Reproducibility
+1. Literate Programming - combining code + comments
+* R-markdown, Quatro, Jupyter Notebooks
+* results get emnbedded, reduces copy & paste errors, ensures provenance tracking
+2. Code Version Control & Sharing
+* Use Git, Github/GitLab/Bitbucket, and Zenodo/Software Heritage (for final versions)
+3. Compute Environment Control
+* software version differences can lead to diff results, package updates can break older scripts
+* use containers (Docker, Singularity), or package managers (Conda, Guix) and document dependencies (`sessionInfo()`, `pip freeze`)
+4. Persistent Data Sharing
+* "data available on request" is not always true
+* deposit datasets in FAIR (findable, accessible, interoperable, resuable) repos
+* domain specific repos are good: GEO, SRA, ENA, PRIDE
+* general datasets can be shared via: Zenodo, Figshare, Dryad
+> In a study of Jupyter Notebooks in biomedical research, only 5.9% produced expected results due to missing data and broken dependencies. - this is crazy!
+5. Documentation
+* include README in repos with project purpose, installation steps, expected outputs
+* use protocol repos like `protocols.io` for detailed workflows
+* use standardized reporting guidelines (MDAR, MIABi)
+
+### Challenges
+* Lack of incentives – Scientists are rewarded for novelty, not reproducibility.
+* Poor journal policies – Most journals do not check if computational results can be reproduced.
+* Training gaps – Many life science researchers lack computational skills.
+* Poor awareness – Many bioinformatics workflows are not documented properly.
+
+### Future Directions
+* Automated reproducibility testing: Journals could integrate continuous validation tools to check reproducibility before publication.
+* More training programs: Initiatives like The Carpentries train researchers in reproducible workflows.
+* Policy changes: Funding agencies could require reproducibility as a condition for grants.
+* Encouraging preprints & open science: Platforms like bioRxiv, eLife and Open Science Framework can host fully reproducible research.
