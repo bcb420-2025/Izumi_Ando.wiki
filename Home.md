@@ -23,6 +23,7 @@ Favorite Food: grapefruit!!
 
 ## Course Journal - P2 Notes from Readings
 * [[Week-1:-Reproducibility]]
+* [[Week-2:-RNA-Seq]]
 
 ## Assignments
 * [Assignment 1 HTML](https://github.com/bcb420-2025/Izumi_Ando/blob/main/A1_Izumi_Ando/Izumi_Ando.html) (journal entry is separate, see Entry 9 above)
