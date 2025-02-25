@@ -42,4 +42,10 @@ Note that you should not be using `limma` but this is used as an example to expl
 ### EdgeR
 from 35 min point
 * different models available for DE: `exactTest` (for data with one factor), `glmQLFTest`Quasi likelihood (for complicated models, highly recommended for bulk RNA seq), `glmLRTest` likelihood ratio test (for experiments with limited samples) - all of these would work for my dataset
+* you do not need to write out correction method for this package
+
+## Heatmaps
+* many packages available : `pheatmap`, `ComplexHeatmap` (recommended by Prof), `Heatmap`
+* 
+
 
