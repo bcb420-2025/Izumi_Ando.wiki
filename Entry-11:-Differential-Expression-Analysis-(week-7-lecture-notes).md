@@ -1,0 +1,45 @@
+Just my notes from the BCB420 lectures provided for week 7.
+
+## Differential Expression
+
+### Packages
+* many packages available, some are specific to certain types of data. for DE in bulk RNAseq, `edgeR` or `DeSeq2` is good. 
+* `limma` : originally for microarrays, updated to also include RNAseq but better for microarray
+* `edgeR` : specialized for bulk RNAseq, contains multiple methods for DE, with similar general linear methods (similar to limma) using **neg binomial model**.
+* `DeSeq2` : details same as edgeR, has different tests
+* `surrat` : for scRNAseq
+
+### Linear Models
+* Linear models "describe a continuous response variable as a function of one or more predictor variables"
+* linear regression is a type of linear model that fits a line to a set of data points
+
+### Correction
+* refers to **multiple hypothesis testing**
+* controls for false discovery rate which increases as you conduct more tests
+* methods: Bonferonni (thought to be overly stringent, p-values mult by number of comparisons), Benjamini-Hochberg, Benjamini-Yekutieli
+* any of them are stringent
+
+### Some analysis you could do
+* MDS Plot (last part of assignment 1) : you could change the colors (groupings) by assigning it based on a different attribute of the data, if available. different attribute groupings might show better separation.
+
+### Example from limma
+Note that you should not be using `limma` but this is used as an example to explain linear models. A similar procedure is provided in the week 6 lecture using `edgeR`. (specific code available in the slides)
+
+1. `model.matrix` : models your data (based on the input variable) in the format of a matrix
+2. load in data and make expression matrix with `ExpressionSet`
+3. fit the model 
+4. use e-based function to calculate differential expression
+
+* think about the appropriate adjustment method, in the example BH is used
+
+### What to do if p-value filtering / correction yields no results
+* one thing you could do is chaning the model by adding a new factor (for example, tumor type and patient)
+* ❓: what do you do if you do not have more factors? - maybe try different models, `edgeR` has multiple models available (below)
+
+### Other
+* you can comparing the results for two different models (not req for A2), go back to lecture around 33min point
+
+### EdgeR
+from 35 min point
+* different models available for DE: `exactTest` (for data with one factor), `glmQLFTest`Quasi likelihood (for complicated models, highly recommended for bulk RNA seq), `glmLRTest` likelihood ratio test (for experiments with limited samples) - all of these would work for my dataset
+
