@@ -45,7 +45,31 @@ from 35 min point
 * you do not need to write out correction method for this package
 
 ## Heatmaps
-* many packages available : `pheatmap`, `ComplexHeatmap` (recommended by Prof), `Heatmap`
-* 
+* many packages available : `pheatmap`, `ComplexHeatmap` (recommended by Prof, easy to add annoations, good documentations), `Heatmap`
+
+**Steps**
+* create a matrix to create the heatmap with
+* usually there is clustering that happens in the functions to optimize distance between similar values
+* need to scale your data to see differences (we basically normalize again), relatively high values will be positive, relatively low numbers will be negative
+* you can subset you data by p-value
+* add annotation to data to see relationship with patterns & characterisitcs
+* the dendogram clustering can be turned off and you can reorder if you think that will give meaningful insight
+
+## Annotation Datasets
+* datasets/databases that help characterize data
+
+**Things to not about annotation sources**     
+* where did it come from? (does it have a primary publicaiton, is it from a consortium etc)
+* how and how often is it released? - important to know when identifier matching isn't working, you can use to rematch with updated identifiers
+* is it versioned?
+* if you use an old annotation dataset, you could lose a lot of information - see how little yellow and how much purple there is     
+
+![image](https://github.com/user-attachments/assets/22a6f6cd-63ed-4bea-8580-3ee4f9562c7a)
+
+**example figure from the "Lecture 7 Annotation Datasets" slides, source unknown**
+
+* GMT file format is used by a lot of software
+* it was defined by GSEA but that tool is now kinda old. you can make your own GMT file with up to date data.
+* not a matrix, it is a list of lists
 
 
