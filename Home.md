@@ -22,6 +22,7 @@ Favorite Food: grapefruit!!
 * [[Entry-10:-The-Human-Protein-Atlas-(Annotation-Source-Assignment)]] 🧚🏼
 * [[Entry-11:-Differential-Expression-Analysis-(week-7-lecture-notes)]]
 * [[Entry-12:-Assignment-2-Workflow]] 🧚🏼
+* [[Entry-14:-G:Profiler-Assignment]] 🧚🏼
 
 ## Course Journal - P2 Notes from Readings
 * [[Week-1:-Reproducibility]]
