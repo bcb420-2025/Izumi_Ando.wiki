@@ -18,10 +18,10 @@ Favorite Food: grapefruit!!
 * [[Entry-6:-Rmd-&-Finding-a-Dataset-(Week-3,-4-lecture-notes)]]
 * [[Entry-7:-Process-of-Finding-a-Dataset]]
 * [[Entry-8:-Working-with-Data(week-5-lecture-notes)]]
-* [[Entry-9:-Assignment-1-Workflow]]
-* [[Entry-10:-The-Human-Protein-Atlas-(Annotation-Source-Assignment)]]
+* [[Entry-9:-Assignment-1-Workflow]] 🧚🏼
+* [[Entry-10:-The-Human-Protein-Atlas-(Annotation-Source-Assignment)]] 🧚🏼
 * [[Entry-11:-Differential-Expression-Analysis-(week-7-lecture-notes)]]
-* [[Entry-12:-Assignment-2-Workflow]]
+* [[Entry-12:-Assignment-2-Workflow]] 🧚🏼
 
 ## Course Journal - P2 Notes from Readings
 * [[Week-1:-Reproducibility]]
