@@ -1,0 +1,11 @@
+## Lecture 10 Recap and GSEA
+* even if the density plot looks the same the box plots could look different - this is why different visualizations are important
+* remember we need to make sure our data follows the assumptions of the tool we are using (ex. `edgeR` assumes a negative binomial distribution, we checked this with the mean-variance plot)          
+===========        
+* `GSEA` is used for non-thresholded analysis - originally dev for microarray data, we need to do calculate the rank by `rank = -log10(p-value)*sign(logFC)` do NOT let GSEA calculate the rank for you
+* `GSEA` is much much more more cited than the other tools
+* it calculates the "enrichment score" and a p-value (slides contain more details about how this is done)
+* if you increase number of permutations, you can stabalize p-values
+* something about genesets ... come back to this (slide 28) - use your own gene sets, Bader lab genesets
+* download Bader Lab genesets via link through R (slide 30)
+* do not use R implementation for GSEA because it is old, use the Java pacakge. there is a new Docker image that contains this.
