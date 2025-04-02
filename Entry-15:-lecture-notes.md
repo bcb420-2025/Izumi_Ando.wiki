@@ -10,8 +10,15 @@
 * download Bader Lab genesets via link through R (slide 30)
 * do not use R implementation for GSEA because it is old, use the Java pacakge. there is a new Docker image that contains this.
 
-## Lecture 11 - Cytoscape
+## Lecture 11 - Cytoscape p1 & 2
 * networks are powerful : reduce complexity, more efficient than tables, data integration, intuitive visualization
 * possible to detect protein complexes from protein-protein networks
-* `cytoscape` is not specific to bioinformatics but is mostly used for it
+* `cytoscape` is not specific to bioinformatics but is mostly used for it, lots of apps, possible to automate as well
+* interface overview starting around 3:30 in p2
+* different types of networks, different visualizations
+* we will use enrichmentmap app within cytoscape
 
+## Lecture 11 - Enrichment Map
+* "you only have to do one in the assignment" - what does this mean
+* `Enrichment Map` is a Cytoscape app that translates enrichments results from different tools into a network (nodes = gene sets, edges = genes in common so the thicker the line the more genes)
+* takes enrichment map file with gene sets (gmt file is optional)
