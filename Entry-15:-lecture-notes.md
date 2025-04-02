@@ -19,8 +19,24 @@
 * we will use enrichmentmap app within cytoscape
 
 ## Lecture 11 - Enrichment Map
-* "you only have to do one in the assignment" - what does this mean
 * `Enrichment Map` is a Cytoscape app that translates enrichments results from different tools into a network (nodes = gene sets, edges = genes in common so the thicker the line the more genes)
 * takes enrichment map file with gene sets (gmt file is optional)
 * look at slide 6 for the math behind each metric (similarity coefficient, jaccard coefficient, overlap)
 * you can map the significance to the size of the node, play around with what you can do
+* you can view the genes associated with a node(s) by clicking on it
+* cmd, click, drag to select
+* take the number identifier, look in databases (ex reactome, wiki pathways)
+* there is also a reactome cytoscape app but does not integrate with cytoscape ecosystem
+* reactome has good pictures but interaction is difficult
+* wiki pathways: also app on cytoscape, details on how to navigate around 11:00 in p2, interaction is possible, you can change colors (by differential signal etc) -  I think I want to use this over reactome
+* `GeneMania` / `String` both have network information as an alternative to Reactome / wiki pathways in case you get no results there
+
+
+## Lecture 12 - Post Analysis p1 & 2
+* post analysis - adding gene sets that were not there when you did EM (ex: drugs, regulators, disease genes etc)
+* adding signature sets
+* exploratory analysis vs known signatures: in exploratory analysis you assign many genes (will take time), whereas in know sig, you only look at a limited set of genes of interest
+* you can check if a certain drug target is related to your significant genesets       
+======== dark matter        
+* the genes we don't see are sometimes important too!
+* dark matter: genes without annotation OR genes that are annotated to genesets that are not part of the significant enrichment results (I guess 
