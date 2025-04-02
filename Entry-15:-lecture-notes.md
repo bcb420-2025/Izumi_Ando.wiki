@@ -47,4 +47,6 @@
 
 ## Lecture 12 - Cytoscape Automation
 * automation panel - if you are having issues in R you can debug them here
+* CyREST : api for cytoscape automation
+* you need to have Cytoscape open to access via R, port access
 
