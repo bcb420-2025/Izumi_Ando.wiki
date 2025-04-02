@@ -23,3 +23,4 @@
 * `Enrichment Map` is a Cytoscape app that translates enrichments results from different tools into a network (nodes = gene sets, edges = genes in common so the thicker the line the more genes)
 * takes enrichment map file with gene sets (gmt file is optional)
 * look at slide 6 for the math behind each metric (similarity coefficient, jaccard coefficient, overlap)
+* you can map the significance to the size of the node, play around with what you can do
