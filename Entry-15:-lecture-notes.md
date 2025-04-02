@@ -39,4 +39,12 @@
 * you can check if a certain drug target is related to your significant genesets       
 ======== dark matter        
 * the genes we don't see are sometimes important too!
-* dark matter: genes without annotation OR genes that are annotated to genesets that are not part of the significant enrichment results (I guess 
+* dark matter: genes without annotation OR genes that are annotated to genesets that are not part of the significant enrichment results 
+* files required: definitions of genesets (gmt file), expression files, GSEA file results 
+* data required: genes in expression set, genes in enrichment results, genes in significant enrichment results
+* visualize with venn diagram
+* think about why you get the numbers you do
+
+## Lecture 12 - Cytoscape Automation
+* automation panel - if you are having issues in R you can debug them here
+
