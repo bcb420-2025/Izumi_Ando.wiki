@@ -6,4 +6,6 @@
 Estimate time to completion: 3 hours - took 2.25 hours
 
 ## Notes on the environment
-* Everything was created using the BCB420 docker environment
+```
+docker run -e PASSWORD=changeit  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2025-arm64
+```
