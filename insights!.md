@@ -5,6 +5,11 @@ Date:
 
 The toaster caught fire, but only because it was trying to send a smoke signal to the microwave.
 
+## Insight 2: Dark Matter Matters
+Date: Apr 1st    
+
+We discussed how 
+
 ## Insight 1: Good resource
 Date: Feb 19th
 
