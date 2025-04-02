@@ -9,3 +9,9 @@
 * something about genesets ... come back to this (slide 28) - use your own gene sets, Bader lab genesets
 * download Bader Lab genesets via link through R (slide 30)
 * do not use R implementation for GSEA because it is old, use the Java pacakge. there is a new Docker image that contains this.
+
+## Lecture 11 - Cytoscape
+* networks are powerful : reduce complexity, more efficient than tables, data integration, intuitive visualization
+* possible to detect protein complexes from protein-protein networks
+* `cytoscape` is not specific to bioinformatics but is mostly used for it
+
