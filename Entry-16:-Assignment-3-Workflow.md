@@ -38,3 +38,6 @@ Writing out the steps I took because they were not obvious.
 ![image](https://github.com/user-attachments/assets/067fc0ec-27f5-4ef9-9ae2-5cd70f19f5a7)       
 * The single positively enriched node was the "HALLMARK_TNFA_SIGNALING_VIANFKB"
 * Installed `AutoAnnotate` app v1.5.2
+* Did the annotations with the default parameters but the labels overlapped so I ran it a second time 
+* Installed `yFiles Layout Algorithms` app v1.1.5
+
