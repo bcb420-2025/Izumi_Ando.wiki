@@ -32,5 +32,9 @@ Writing out the steps I took because they were not obvious.
 * Opened the Cytoscape app, opened EnrichmentMap from the "Apps" section in the menu at the top.
 * Opened the data input panel.
 * Input and parameters as shown in the screenshot of the EnrichmentMap input page below.
-![image](https://github.com/user-attachments/assets/6d1f0fdc-2b3c-497b-b5ae-5fa9c0adcf21)
+![image](https://github.com/user-attachments/assets/6d1f0fdc-2b3c-497b-b5ae-5fa9c0adcf21)       
+* Selecting cluster `cmd` + `click` + `drag`
+* In the "Style" panel, I set the mapping variable to "NES", and it was very apparent that the majority of the gene sets were down enriched (there was only one visible node that had a strong, positive NES value). A screenshot of this initial network is below.
+![image](https://github.com/user-attachments/assets/067fc0ec-27f5-4ef9-9ae2-5cd70f19f5a7)       
+* The single positively enriched node was the "HALLMARK_TNFA_SIGNALING_VIANFKB"
 
