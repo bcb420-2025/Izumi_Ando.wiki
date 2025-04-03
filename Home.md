@@ -10,7 +10,7 @@ Email: [izumi.ando@mail.utoronto.ca](izumi.ando@mail.utoronto.ca)
 Favorite Food: grapefruit!!
 
 ## Course Journal - P1
-* [[Entry-1:-Account-Set-Up]]
+* [[Entry-1:-Account-Set-Up]] 🧚🏼
 * [[Entry-2:-Notes-from-Prep-Material]]
 * [[Entry-3:-Plagiarism-Module-in-Bioinfo-Prep]]
 * [[Entry-4:-R-Basics-Notes]]
