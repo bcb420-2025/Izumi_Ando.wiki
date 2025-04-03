@@ -4,7 +4,7 @@ For this assignment, I downloaded the `GSEA` v4.4.0 Java app for MacOS (silicon)
 
 ### Parameters and Inputs Used
 
-| Parameter / Input | Column B |
+| Parameter / Input | Selection |
 |----------|----------|
 | Ranked List  | [provided mesenchymal vs immuno rank](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)  |
 | Geneset * | [Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2025_symbol.gmt](https://download.baderlab.org/EM_Genesets/March_01_2025/Human/symbol/Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2025_symbol.gmt) |
