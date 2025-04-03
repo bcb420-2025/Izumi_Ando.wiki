@@ -25,3 +25,12 @@ ranked_list <-
 names(ranked_list) <- rownames(qlf_output_hits_table)
 ranked_list <- sort(ranked_list, decreasing = TRUE)
 ```
+
+### EnrichmentMap in Cytoscape
+Writing out the steps I took because they were not obvious.      
+* Installed `Cytoscape` v3.10.3 for MacOS, `EnrichmentMap` v3.5.0 from the website.
+* Opened the Cytoscape app, opened EnrichmentMap from the "Apps" section in the menu at the top.
+* Opened the data input panel.
+* Input and parameters as shown in the screenshot of the EnrichmentMap input page below.
+![image](https://github.com/user-attachments/assets/6d1f0fdc-2b3c-497b-b5ae-5fa9c0adcf21)
+
