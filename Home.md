@@ -24,15 +24,20 @@ Favorite Food: grapefruit!!
 * [[Entry-12:-Assignment-2-Workflow]] 🧚🏼
 * [[Entry-13:-ORA-(week-8-lecture-notes)]]
 * [[Entry-14:-G:Profiler-Assignment]] 🧚🏼
+* [[Entry-15:-Lecture-notes-weeks-10-to-12]]
+* [[Entry-16:-Assignment-3-Workflow]] 🧚🏼
+* [[Entry-17:-GSEA-Assignment]] 🧚🏼
 
 ## Course Journal - P2 Notes from Readings
 * [[Week-1:-Reproducibility]]
 * [[Week-2:-RNA-Seq]]
 
 ## Assignments
+* [Account Set Up](https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-1:-Account-Set-Up)
 * [Assignment 1 HTML](https://github.com/bcb420-2025/Izumi_Ando/blob/main/A1_Izumi_Ando/Izumi_Ando.html) (journal entry is separate, see Entry 9 above)
 * [Annotation Source Assignment](https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-10%3A-The-Human-Protein-Atlas-%28Annotation-Source-Assignment%29)
 * [G:Profiler Assignment](https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-14%3A-G%3AProfiler-Assignment)
+* [GSEA Assignment](https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-17:-GSEA-Assignment)
 
 ## Other Pages
 * [[insights!]]
