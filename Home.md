@@ -33,6 +33,7 @@ Favorite Food: grapefruit!!
 * [[Week-3:-Overview-of-RNA-Seq]]
 * [[Week-4:-Normalization]]
 * [[Week-5:-DE-Protocol]]
+* [[Week-6:-edgeR]]
 
 ## Assignments
 * [Account Set Up](https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-1:-Account-Set-Up)
