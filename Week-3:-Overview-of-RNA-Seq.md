@@ -1,8 +1,13 @@
-⏰ - expected 1.5 hours : actual 
+⏰ - expected 1.5 hours : actual 3 hours 
 ## RNA Sequencing: the teenage years
 
 ### Citation
-Stark, R., Grzelak, M., & Hadfield, J. (2019). RNA sequencing: the teenage years. Nature reviews. Genetics, 20(11), 631–656. https://doi.org/10.1038/s41576-019-0150-2
+Stark, R., Grzelak, M., & Hadfield, J. (2019). RNA sequencing: the teenage years. Nature reviews. Genetics, 20(11), 631–656. https://doi.org/10.1038/s41576-019-0150-2       
+
+
+Below is a short summary of the biggest takeaways from the paper. Smaller notes and highlights are on my iPad.          
+![image](https://github.com/user-attachments/assets/5bf52090-0cc4-45d0-8d24-e95cd37be4b0)         
+**Screenshot of Figure 1 from the paper. Super intuitive.**
 
 #### overview of rna-seq evolution  
 - outlines standard workflow: rna extraction, mRNA enrichment, cDNA synthesis, adaptor ligation, sequencing, and computational processing  
