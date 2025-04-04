@@ -6,6 +6,9 @@ Reimand, J., Isserlin, R., Voisin, V., Kucera, M., Tannus-Lopes, C., Rostamianfa
 
 ### Notes  
 
+![image](https://github.com/user-attachments/assets/839e4dd2-d5ec-40b8-ad7a-cc8703bf727a)         
+**Screenshot of Figure 1, good summary & intuitive**        
+
 #### general idea  
 - most omics experiments give you huge gene lists → need pathway analysis to make sense of them  
 - this protocol walks through 3 steps: define the gene list, do enrichment analysis, then visualize & interpret  
