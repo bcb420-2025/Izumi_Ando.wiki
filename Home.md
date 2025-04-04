@@ -31,6 +31,7 @@ Favorite Food: grapefruit!!
 ## Course Journal - P2 Notes from Readings
 * [[Week-1:-Reproducibility]]
 * [[Week-3:-Overview-of-RNA-Seq]]
+* [[Week-4:-Normalization]]
 
 ## Assignments
 * [Account Set Up](https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-1:-Account-Set-Up)
