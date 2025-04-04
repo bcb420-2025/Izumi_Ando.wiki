@@ -4,6 +4,15 @@
 ### Citation
 Stark, R., Grzelak, M., & Hadfield, J. (2019). RNA sequencing: the teenage years. Nature reviews. Genetics, 20(11), 631–656. https://doi.org/10.1038/s41576-019-0150-2
 
-### Notes
-**General Biology**      
-* over 90% of human genes are alternatively spliced into two or more distinct and expressed isoforms
+#### overview of rna-seq evolution  
+- outlines standard workflow: rna extraction, mRNA enrichment, cDNA synthesis, adaptor ligation, sequencing, and computational processing  
+- tracks rna-seq’s growth from early bulk dge assays to current single-cell and spatial transcriptomics  
+
+#### technical challenges and solutions  
+- discusses reproducibility issues due to variable library preps, software versions, and mapping ambiguities  
+- short-read limitations: difficulty in resolving isoforms, problems with multi-mapped reads, transcript length biases  
+- emerging long-read technologies (pacbio, nanopore, direct rna-seq) promise full-length transcript capture and detection of rna modifications (eg, m6a)  
+
+#### future directions  
+- mentions how improved computational methods (isoform reconstruction, novel statistical models) are addressing limitations  
+- emphasizes the continuous evolution and broadening of rna-seq applications beyond simple differential expression  
