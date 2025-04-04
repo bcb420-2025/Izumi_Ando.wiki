@@ -35,3 +35,33 @@ Chen, Y., Chen, L., Lun, A. T. L., Baldoni, P. L., & Smyth, G. K. (2024). edgeR 
 #### Why this is useful  
 - Better FDR control even in small-n scenarios—critical when doing real-world bio work with limited replicates.  
 - Very general contrast support (e.g., ANOVA-style tests, group averages, etc.).  
+
+## edgeR: a Bioconductor package for differential expression analysis of digital gene expression data  
+a foundational paper that introduces edgeR’s core statistical framework for analyzing count-based gene expression data using negative binomial models  
+
+### Citation  
+Robinson, M. D., McCarthy, D. J., & Smyth, G. K. (2010). edgeR: a Bioconductor package for differential expression analysis of digital gene expression data. *Bioinformatics*, 26(1), 139–140. https://doi.org/10.1093/bioinformatics/btp616  
+
+### Notes  
+
+#### motivation + model  
+- developed for RNA-seq, SAGE, and other digital expression datasets with count-based output  
+- models gene counts with the negative binomial distribution to account for both biological and technical variability  
+- dispersion parameter is key—reflects overdispersion compared to Poisson  
+
+#### key features of edgeR (at the time)  
+- exact test for two-group comparisons based on NB distribution  
+- empirical Bayes methods to estimate dispersion across genes, improving stability in small-n datasets  
+- generalized linear model (GLM) framework supports complex experimental designs  
+- support for normalization via trimmed mean of M-values (TMM)  
+
+#### strengths  
+- handles low-replicate datasets well (esp important for early RNA-seq studies)  
+- GLM formulation allows differential expression testing beyond simple case-control  
+- implemented in R, integrates with Bioconductor—transparent and scriptable  
+
+#### thoughts  
+- very statistical at its core, designed with flexibility in mind  
+- one of the first tools that explicitly tackled the overdispersion problem in RNA-seq  
+- useful even now for understanding the assumptions behind DE analysis of counts  
+
