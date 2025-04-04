@@ -45,6 +45,8 @@ Favorite Food: grapefruit!!
 * [G:Profiler Assignment](https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-14%3A-G%3AProfiler-Assignment)
 * [Assignment 2 HTML](https://github.com/bcb420-2025/Izumi_Ando/blob/main/A2_Izumi_Ando.html) (journal entry is separate, see Entry 12 above)
 * [GSEA Assignment](https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-17:-GSEA-Assignment)
+* [Assignment 3 HTML](https://github.com/bcb420-2025/Izumi_Ando/blob/main/A2_Izumi_Ando.html) (journal entry is separate, see Entry 16 above)
+
 
 ## Other Pages
 * [[insights!]]
