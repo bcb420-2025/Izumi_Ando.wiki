@@ -65,5 +65,5 @@ Wadi, L., Meyer, M., Weiser, J., Stein, L. D., & Reimand, J. (2016). Impact of o
   - reproducible access to older versions (g:Profiler does this well)  
 
 ![image](https://github.com/user-attachments/assets/22cbfb65-17fb-4d73-9fc5-c5972473fe9d)       
-**Screenshot of part e of Figure 1**
+**Screenshot of part e of Figure 1, also mentioned in lecture slides this week**
 
