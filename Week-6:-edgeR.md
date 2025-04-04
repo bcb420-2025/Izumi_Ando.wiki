@@ -43,6 +43,7 @@ a foundational paper that introduces edgeR’s core statistical framework for an
 Robinson, M. D., McCarthy, D. J., & Smyth, G. K. (2010). edgeR: a Bioconductor package for differential expression analysis of digital gene expression data. *Bioinformatics*, 26(1), 139–140. https://doi.org/10.1093/bioinformatics/btp616  
 
 ### Notes  
+- not requireed reading
 
 #### motivation + model  
 - developed for RNA-seq, SAGE, and other digital expression datasets with count-based output  
