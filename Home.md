@@ -34,6 +34,7 @@ Favorite Food: grapefruit!!
 * [[Week-4:-Normalization]]
 * [[Week-5:-DE-Protocol]]
 * [[Week-6:-edgeR]]
+* [[Week-8:-ORA]]
 
 ## Assignments
 * [Account Set Up](https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-1:-Account-Set-Up)
