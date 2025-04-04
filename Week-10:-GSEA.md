@@ -23,7 +23,7 @@ Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillett
 - also normalizes ES for gene set size to get NES  
 
 ![image](https://github.com/user-attachments/assets/87aa936d-6324-4f05-95c1-8274d334d22a)          
-**example of GSEA result visualization**
+**example of GSEA result visualization, from figure 1 of paper**
 
 #### things i liked  
 - concept of the *leading-edge subset* — the core set of genes in a pathway that drives enrichment  
